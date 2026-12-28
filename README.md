@@ -5,3 +5,4 @@
 - [x] Pg inicial
 - [] Pg da loja
   
+ola 🖖🤙
