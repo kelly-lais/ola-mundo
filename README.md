@@ -2,3 +2,6 @@
  Meu *primeiro* repositório versionado de Git e GitHub.
  
  **Editei essa linha diretamente do site**
+- [] Pg inicial
+- [] Pg da loja
+  
