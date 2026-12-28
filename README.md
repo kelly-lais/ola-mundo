@@ -1,4 +1,4 @@
 # Olá, mundo!
- Meu primeiro repositório versionado de Git e GitHub.
+ Meu *primeiro* repositório versionado de Git e GitHub.
  
- Editei essa linha diretamente do site.
+ **Editei essa linha diretamente do site**
